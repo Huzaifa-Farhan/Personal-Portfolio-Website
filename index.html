@@ -411,6 +411,12 @@
     .project-link { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-size: 0.75rem; text-decoration: none; transition: color 0.2s; }
     .project-link:hover { color: var(--teal); }
 
+    /* CURRENT WORK */
+    .current-card { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+    .current-status { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+    .current-status li { font-size: 0.8rem; color: #8a9ab5; line-height: 1.7; padding-left: 4rem; position: relative; }
+    .current-status strong { position: absolute; left: 0; color: var(--teal); font-weight: 400; font-size: 0.7rem; line-height: 1.95; letter-spacing: 0.1em; text-transform: uppercase; }
+
     /* CONTACT */
     .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
     .contact-info p { color: var(--muted); font-size: 0.85rem; line-height: 1.85; margin-bottom: 2rem; }
@@ -491,6 +497,7 @@
       #about .about-grid { grid-template-columns: 1fr; gap: 3rem; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .contact-wrapper { grid-template-columns: 1fr; gap: 3rem; }
+      .current-card { grid-template-columns: 1fr; gap: 1.5rem; }
       .stats-row { gap: 2rem; }
       .atom-rings { display: none; }
       nav { padding: 1rem 1.5rem; }
@@ -514,6 +521,7 @@
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
+    <li><a href="#current">Current</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -536,16 +544,15 @@
   <div class="hero-content">
     <div class="hero-tag">
       <span class="hero-tag-dot"></span>
-      Software Intern @ Ontario Power Generation
+      Open to New Grad &amp; Entry-Level Roles
     </div>
     <h1 class="hero-name">
       Software<br />
       <span class="accent">Engineer</span>
     </h1>
     <p class="hero-sub">
-      OntarioTech University · Currently interning at OPG with the M&D Center. <br>
-      Final year ahead — then eyes set on energy tech or fintech. <br>
-      Built to solve hard problems with precision, leadership, and code that holds up.
+      Hi, I'm Huzaifa Farhan, a final-year Software Engineering student at Ontario Tech University with industry experience in software development, quantitative analysis, and data analytics. <br>
+      Seeking full-time roles in software engineering, data analytics, and AI/ML.
     </p>
     <div class="hero-ctas">
       <a href="#projects" class="btn btn-primary">View My Work &rarr;</a>
@@ -554,9 +561,9 @@
   </div>
 
   <div class="hero-readout">
-    <div class="readout-item"><span class="rdot"></span>OPG Intern — Active</div>
-    <div class="readout-item"><span class="rdot o"></span>Energy · Fintech</div>
-    <div class="readout-item"><span class="rdot"></span>OntarioTech · Final Year</div>
+    <div class="readout-item"><span class="rdot"></span>Available — Full-Time</div>
+    <div class="readout-item"><span class="rdot o"></span>Software · Data · AI/ML</div>
+    <div class="readout-item"><span class="rdot"></span>Ontario Tech · Final Year</div>
   </div>
 </section>
 
@@ -568,17 +575,20 @@
   <div class="about-grid">
     <div class="about-text">
       <p>
-        I'm a <strong>Software Engineering student at OntarioTech University</strong>, currently interning at <strong>Ontario Power Generation (OPG)</strong>, one of Canada's largest power producers, where I'm getting firsthand experience applying software engineering in a high-stakes, safety-critical environment.
+        I'm a <strong>final-year Software Engineering student at Ontario Tech University</strong> with industry experience in software development, quantitative analysis, and data analytics.
       </p>
       <p>
-        After my internship wraps up, I head back to finish my <strong>final year at OntarioTech</strong>, with the goal of returning to OPG full-time or pivoting into the <strong>fintech space</strong>, two industries that both demand the same thing: reliable, precision-built software that performs when it matters most.
+        I recently completed my internship at <strong>Ontario Power Generation (OPG)</strong>, where I worked on internal software solutions, data pipelines, workflow automation, and application development.
       </p>
       <p>
-        I thrive on hard problems. Whether it's debugging complex systems at a nuclear facility or architecting financial software that can't fail, I bring the same engineering mindset; methodical, rigorous, and built for high standards.
+        I'm passionate about building scalable software, leveraging data to solve real-world problems, and exploring the intersection of <strong>artificial intelligence and software engineering</strong>.
+      </p>
+      <p>
+        I'm actively seeking <strong>full-time new graduate and entry-level opportunities</strong> in software engineering, data analytics, and AI/ML.
       </p>
       <div class="stats-row">
         <div><div class="stat-num">4+</div><div class="stat-label">Years Coding</div></div>
-        <div><div class="stat-num">11</div><div class="stat-label">Projects</div></div>
+        <div><div class="stat-num">14</div><div class="stat-label">Projects</div></div>
         <div><div class="stat-num">0</div><div class="stat-label">Incidents</div></div>
       </div>
     </div>
@@ -609,24 +619,24 @@
 
       <div class="skills-grid">
         <div class="skill-item">
-          <div class="skill-icon">⚡</div>
-          <div class="skill-name">OPG / Energy Tech</div>
-          <div class="skill-desc">Interning at Ontario Power Generation in a safety-critical software environment</div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-icon">💹</div>
-          <div class="skill-name">Fintech Ambitions</div>
-          <div class="skill-desc">Targeting financial software — where reliability and precision are non-negotiable</div>
-        </div>
-        <div class="skill-item">
           <div class="skill-icon">💻</div>
-          <div class="skill-name">Full-Stack Dev</div>
-          <div class="skill-desc">Building complete solutions from frontend to backend</div>
+          <div class="skill-name">Languages</div>
+          <div class="skill-desc">Python · Java · C++ · C# · JavaScript · TypeScript · SQL</div>
         </div>
         <div class="skill-item">
-          <div class="skill-icon">🔍</div>
-          <div class="skill-name">Troubleshooting</div>
-          <div class="skill-desc">Advanced diagnostics across complex systems</div>
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">Web &amp; Software Dev</div>
+          <div class="skill-desc">Angular · .NET · REST APIs · Full-Stack Development</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🧠</div>
+          <div class="skill-name">AI &amp; Data Analytics</div>
+          <div class="skill-desc">PyTorch · Machine Learning · Data Modeling · Data Processing · Databricks</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-icon">🛠️</div>
+          <div class="skill-name">Tools &amp; Technologies</div>
+          <div class="skill-desc">Git · GitHub · Azure DevOps · Figma · Agile Development</div>
         </div>
       </div>
     </div>
@@ -635,13 +645,87 @@
 
 <div class="section-divider"></div>
 
+<section id="current">
+  <div class="section-label">02 — In Progress</div>
+  <h2 class="section-title">Currently Working On</h2>
+  <div class="project-card current-card">
+    <div>
+      <div class="project-title">AI Crop Disease Detection &amp; Monitoring Platform</div>
+      <p class="project-desc">My final-year capstone: an AI-powered platform designed to detect crop diseases and support agricultural monitoring.</p>
+      <div class="project-tags">
+        <span class="tag">Capstone</span>
+        <span class="tag">React</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Python</span>
+      </div>
+      <a href="https://github.com/sufiyaarab/cropdisease_detector" target="_blank" class="project-link">GitHub &rarr;</a>
+    </div>
+    <ul class="current-status">
+      <li><strong>Done</strong> First development phase complete, with a functional MVP delivered.</li>
+      <li><strong>Now</strong> Preparing for the next development cycle.</li>
+      <li><strong>Next</strong> Enhanced detection capabilities, platform functionality, and overall user experience in the upcoming semester.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
 <section id="projects">
-  <div class="section-label">02 — What I've Built</div>
+  <div class="section-label">03 — What I've Built</div>
   <h2 class="section-title">Projects</h2>
   <div class="projects-grid">
 
     <div class="project-card">
       <div class="project-num">01</div>
+      <div class="project-title">Caddie</div>
+      <p class="project-desc">A golf booking companion that walks you through a complete tee-time booking by voice, typed answers, or quick replies, with a live summary and price estimate. Team project.</p>
+      <div class="project-tags">
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Web Speech API</span>
+      </div>
+      <div style="display:flex; gap:1rem;">
+        <a href="https://github.com/Huzaifa-Farhan/caddie-golf-avatar" target="_blank" class="project-link">GitHub &rarr;</a>
+        <a href="https://caddie-golf-avatar.onrender.com" target="_blank" class="project-link">Live &rarr;</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">02</div>
+      <div class="project-title">GeoPark</div>
+      <p class="project-desc">A distributed smart parking system: every lot runs as its own service with simulated sensors and dynamic pricing, and a coordinator ranks lots and handles reservations. Team project.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">React</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">SQLite</span>
+      </div>
+      <div style="display:flex; gap:1rem;">
+        <a href="https://github.com/Huzaifa-Farhan/GeoPark" target="_blank" class="project-link">GitHub &rarr;</a>
+        <a href="https://geopark-oshawa.onrender.com" target="_blank" class="project-link">Live &rarr;</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">03</div>
+      <div class="project-title">GridSight</div>
+      <p class="project-desc">Forecasts Ontario's hourly electricity demand one week ahead and compares a baseline, Ridge, LSTM, and Transformer on the same week, with a what-if temperature slider. Team project.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">scikit-learn</span>
+        <span class="tag">pandas</span>
+      </div>
+      <div style="display:flex; gap:1rem;">
+        <a href="https://github.com/Huzaifa-Farhan/GridSight" target="_blank" class="project-link">GitHub &rarr;</a>
+        <a href="https://gridsight-ontario.onrender.com" target="_blank" class="project-link">Live &rarr;</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">04</div>
       <div class="project-title">Dijkstra's Pathfinding Visualizer</div>
       <p class="project-desc">An interactive visualizer for Dijkstra's pathfinding algorithm, demonstrating shortest-path traversal across a dynamic grid in real time.</p>
       <div class="project-tags">
@@ -657,7 +741,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">02</div>
+      <div class="project-num">05</div>
       <div class="project-title">Typing Game</div>
       <p class="project-desc">A fast-paced typing speed game that tests accuracy and WPM with randomized prompts and real-time feedback.</p>
       <div class="project-tags">
@@ -672,7 +756,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">03</div>
+      <div class="project-num">06</div>
       <div class="project-title">Weather App</div>
       <p class="project-desc">A clean weather application that fetches live forecast data by location using a public weather API with dynamic UI updates.</p>
       <div class="project-tags">
@@ -687,7 +771,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">04</div>
+      <div class="project-num">07</div>
       <div class="project-title">Chess Game</div>
       <p class="project-desc">A fully functional two-player chess game built from scratch with move validation, check detection, and turn-based logic.</p>
       <div class="project-tags">
@@ -702,7 +786,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">05</div>
+      <div class="project-num">08</div>
       <div class="project-title">Sudoku Solver</div>
       <p class="project-desc">An automated Sudoku solver using a backtracking algorithm that efficiently fills in valid solutions for any given puzzle.</p>
       <div class="project-tags">
@@ -715,7 +799,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">06</div>
+      <div class="project-num">09</div>
       <div class="project-title">Arduino Temperature Tester</div>
       <p class="project-desc">A hardware-software integration project using an Arduino sensor to log and visualize real-time temperature data via Python.</p>
       <div class="project-tags">
@@ -729,7 +813,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">07</div>
+      <div class="project-num">10</div>
       <div class="project-title">Image To Text</div>
       <p class="project-desc">An OCR tool that extracts and outputs readable text from image files using Python's vision processing libraries.</p>
       <div class="project-tags">
@@ -742,7 +826,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">08</div>
+      <div class="project-num">11</div>
       <div class="project-title">Ping Pong Game</div>
       <p class="project-desc">A classic Pong arcade game with smooth paddle physics, score tracking, and increasing ball speed as the match progresses.</p>
       <div class="project-tags">
@@ -757,7 +841,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">09</div>
+      <div class="project-num">12</div>
       <div class="project-title">Sliding Puzzle Game</div>
       <p class="project-desc">A tile-based sliding puzzle game where players rearrange numbered tiles to reach the correct order with move counting.</p>
       <div class="project-tags">
@@ -772,7 +856,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">10</div>
+      <div class="project-num">13</div>
       <div class="project-title">Web Scraper</div>
       <p class="project-desc">A Python script that automatically scrapes, parses, and exports structured data from websites into a spreadsheet format.</p>
       <div class="project-tags">
@@ -785,7 +869,7 @@
     </div>
 
     <div class="project-card">
-      <div class="project-num">11</div>
+      <div class="project-num">14</div>
       <div class="project-title">To-Do List App</div>
       <p class="project-desc">A clean, persistent to-do list app with add, complete, and delete functionality — keeping tasks organized with a minimal UI.</p>
       <div class="project-tags">
@@ -805,12 +889,12 @@
 <div class="section-divider"></div>
 
 <section id="contact">
-  <div class="section-label">03 — Let's Talk</div>
+  <div class="section-label">04 — Let's Talk</div>
   <h2 class="section-title">Contact Me</h2>
   <div class="contact-wrapper">
     <div class="contact-info">
       <p>
-        Currently interning at OPG with the M&D Center. Heading back to finish my final year at OntarioTech. Open to conversations about returning to the energy sector or breaking into fintech after graduation. If you've got an opportunity that fits, let's talk.
+        I'm always interested in connecting with software engineers, recruiters, and professionals working in technology. Whether it's an opportunity, an interesting project, or a conversation about software engineering, feel free to reach out!
       </p>
       <div class="contact-links">
         <a href="mailto:huzaifa.farhan042@gmail.com" class="contact-link">
@@ -851,7 +935,7 @@
 
 <footer>
   <span class="footer-left"><span class="footer-icon">☢</span> &copy; 2026 — Engineered with precision.</span>
-  <span>OntarioTech University &middot; OPG Intern &middot; Energy &amp; Fintech</span>
+  <span>Ontario Tech University &middot; Software &middot; Data &middot; AI/ML</span>
 </footer>
 
 <script>
