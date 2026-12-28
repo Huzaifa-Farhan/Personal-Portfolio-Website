@@ -1,19 +1,20 @@
-# Personal-Portfolio-Website
-Welcome to my GitHub profile! I am Huzaifa Farhan, a Software Engineering student at OntarioTech University. This repository showcases my projects and skills as I continue to develop my expertise in various areas of software engineering.  
+# Personal Portfolio Website
+
+The source of my portfolio, live at [huzaifafarhan.com](http://huzaifafarhan.com/). It is a single static page (`index.html`) that GitHub Pages redeploys on every push to `main`.
 
 ## About Me
-I am passionate about coding and continuously seek to expand my knowledge through hands-on projects. My main interests include front-end development, back-end development, and project management. I enjoy solving complex problems and creating functional, user-centric applications.  
+
+I'm Huzaifa Farhan, a final-year Software Engineering student at Ontario Tech University with industry experience in software development, quantitative analysis, and data analytics. I recently completed my internship at Ontario Power Generation (OPG).
+
+I'm actively seeking full-time new graduate and entry-level opportunities in software engineering, data analytics, and AI/ML.
 
 ## Skills
-Front-end Development: HTML, CSS, JavaScript, ReactJS  
-Back-end Development: C++, Java, Python, MySQL  
-Project Management: Excel, VBA  
+
+- **Languages:** Python, Java, C++, C#, JavaScript, TypeScript, SQL
+- **Web & Software Development:** Angular, .NET, REST APIs, Full-Stack Development
+- **AI & Data Analytics:** PyTorch, Machine Learning, Data Modeling, Data Processing, Databricks
+- **Tools & Technologies:** Git, GitHub, Azure DevOps, Figma, Agile Development
 
 ## Contact
-Feel free to reach out to me for any inquiries or collaborations!  
-**GitHub:** [Huzaifa Farhan](https://github.com/Huzaifa-Farhan)  
-**LinkedIn:** [Huzaifa Farhan](https://www.linkedin.com/in/huzaifafarhan17/)  
-**Email:** [huzaifa.farhan042@gmail.com](mailto:huzaifa.farhan042@gmail.com)  
 
-
-**Thank you for visiting my portfolio!**
+[GitHub](https://github.com/Huzaifa-Farhan) · [LinkedIn](https://www.linkedin.com/in/huzaifafarhan17/) · [huzaifa.farhan042@gmail.com](mailto:huzaifa.farhan042@gmail.com)
